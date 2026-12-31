@@ -1,0 +1,99 @@
+@import "tailwindcss";
+
+@layer base {
+  :root {
+    --font-sans: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, sans-serif;
+    --font-mono: 'JetBrains Mono', monospace;
+
+    /* Clean, Natural Professional Color Palette */
+    --color-canvas: #FAFAFA;
+    --color-surface: #FFFFFF;
+    --color-surface-subtle: #F4F4F5;
+    --color-border: #E4E4E7;
+    --color-border-subtle: #F4F4F5;
+    
+    --color-text-primary: #18181B;
+    --color-text-secondary: #71717A;
+    --color-text-tertiary: #A1A1AA;
+
+    --color-blue-primary: #2563EB;
+    --color-blue-hover: #1D4ED8;
+    --color-accent-bg: #EFF6FF;
+
+    --color-dark-surface: #18181B;
+  }
+
+  body {
+    font-family: var(--font-sans);
+    background-color: #FAFAFA;
+    color: #18181B;
+    overflow-x: hidden;
+    -webkit-font-smoothing: antialiased;
+  }
+}
+
+/* Custom Clean Scrollbars */
+::-webkit-scrollbar {
+  width: 5px;
+  height: 5px;
+}
+::-webkit-scrollbar-track {
+  background: #FAFAFA;
+}
+::-webkit-scrollbar-thumb {
+  background: #D4D4D8;
+  border-radius: 9999px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #A1A1AA;
+}
+
+/* Clean Professional Buttons */
+.btn-primary {
+  background-color: #18181B;
+  color: #FFFFFF;
+  border-radius: 0.625rem;
+  font-weight: 600;
+  transition: background-color 0.15s ease, transform 0.15s ease;
+}
+.btn-primary:hover {
+  background-color: #27272A;
+}
+
+.btn-secondary {
+  background-color: #FFFFFF;
+  color: #18181B;
+  border: 1px solid #E4E4E7;
+  border-radius: 0.625rem;
+  font-weight: 600;
+  transition: background-color 0.15s ease, border-color 0.15s ease;
+}
+.btn-secondary:hover {
+  background-color: #F4F4F5;
+  border-color: #D4D4D8;
+}
+
+.btn-blue {
+  background-color: #2563EB;
+  color: #FFFFFF;
+  border-radius: 0.625rem;
+  font-weight: 600;
+  transition: background-color 0.15s ease;
+}
+.btn-blue:hover {
+  background-color: #1D4ED8;
+}
+
+/* Understated Card Container */
+.card-base {
+  background-color: #FFFFFF;
+  border: 1px solid #E4E4E7;
+  border-radius: 1rem;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.04);
+}
+
+.card-dark {
+  background-color: #18181B;
+  color: #FFFFFF;
+  border-radius: 1rem;
+}
